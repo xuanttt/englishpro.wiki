@@ -1,0 +1,6 @@
+#Lesson
+
+|カラム名 | 物理名 | 型 |　NULL | インデックス|
+|:-----:|:-----|-----:|-----:|:-----:|
+|ID|id|int|Not null|PK|
+|レッソン内容|content|text|Not null||
