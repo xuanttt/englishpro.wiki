@@ -1,0 +1,11 @@
+#Problem
+
+|カラム名 | 物理名 | 型 |　NULL | インデックス|
+|:-----:|:-----|-----:|-----:|:-----:|
+|ID|id|int|Not null|PK|
+|問題内容|content|varchar(63)|Not null||
+|間違い単語ID１|wrongwordid1|text|Not null||
+|間違い単語ID２|wrongwordid2|text|Not null||
+|間違い単語ID３|wrongwordid3|text|Not null||
+|正しい単語ID|rightword|text|Not null||
+|テストID|lessonid|int|Not null||
